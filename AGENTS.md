@@ -206,6 +206,7 @@ Don't run `npm run dev` in the background (stdin EOF kills it). Don't try to aut
 - `typecheck` + `lint` pass, build succeeds, manifest has expected permissions.
 - Grep **string literals** in build artifacts (IDs, permission names) to confirm code landed — they survive minification; function names don't (the Oxc minifier mangles them).
 - After Upstash changes: `node scripts/probe-upstash.mjs` (live probe, self-cleans). Not part of `npm test`.
+- `npm run audit` stays at 0 high. `package.json` overrides `domutils` to 4.1.2 because `wxt → linkedom → htmlparser2@10.1.0` pins `domutils ^3.2.2` (vulnerable <=4.0.2); drop the override once linkedom moves to htmlparser2 >=11.
 
 ### WXT gotchas
 

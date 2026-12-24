@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Tooling — TypeScript 7.1 baseline (no TS 6 bridge); ESLint + typescript-eslint replaced by Oxlint; Prettier retained for formatting.
 
+### Fixed
+
+- Security audit — override `domutils` to 4.1.2 to clear the domutils <=4.0.2 advisories pulled in via wxt → linkedom → htmlparser2.
+
 ## [0.1.1] - 2026-11-09
 
 ### Fixed
