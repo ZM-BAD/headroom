@@ -20,8 +20,8 @@
     "zip:chrome": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "zip:edge": "wxt zip -b edge",
-    "lint": "eslint . --max-warnings 0",
-    "lint:fix": "eslint . --max-warnings 0 --fix",
+    "lint": "oxlint . --max-warnings 0",
+    "lint:fix": "oxlint . --max-warnings 0 --fix",
     "test": "vitest",
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage",
@@ -43,21 +43,19 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.0.5",
-    "eslint": "^10.13.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.9.10",
     "sharp": "^0.35.5",
-    "typescript": "^6.0.2",
-    "typescript-eslint": "^8.72.0",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.5",
     "wxt": "^0.21.4"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
-      "eslint --fix --max-warnings 0",
+      "oxlint --fix --max-warnings 0",
       "prettier --write"
     ],
     "*.{json,md,html,css,yml,yaml,mjs,js}": [

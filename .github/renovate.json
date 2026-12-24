@@ -17,13 +17,8 @@
 
   "packageRules": [
     {
-      "description": "Linting & formatting — ESLint + Prettier",
-      "matchPackageNames": [
-        "eslint",
-        "@eslint/js",
-        "typescript-eslint",
-        "prettier"
-      ],
+      "description": "Linting & formatting — Oxlint + Prettier",
+      "matchPackageNames": ["oxlint", "prettier"],
       "groupName": "Linting & Formatting"
     },
     {
