@@ -144,7 +144,7 @@ const ICON_GRAY = {
 } as const;
 
 /** Firefox sidebarAction API — not typed by WXT. */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+// oxlint-disable-next-line typescript/no-explicit-any
 const sidebarAction = (browser as any).sidebarAction as
   | {
       setIcon(d: {

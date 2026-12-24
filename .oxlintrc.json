@@ -1,5 +1,7 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
+  // Migrated from the ESLint + typescript-eslint recommended presets.
+  // Oxlint nursery rules (no-undef, no-useless-assignment) are omitted.
   "plugins": ["typescript"],
   "categories": {
     "correctness": "off"
@@ -7,6 +9,7 @@
   "env": {
     "builtin": true
   },
+  // WXT auto-imports
   "globals": {
     "defineBackground": "readonly",
     "defineContentScript": "readonly",
@@ -18,6 +21,8 @@
     ".wxt/**",
     "node_modules/**",
     "dist/**",
+    // Debug/dev-only scripts that hit external services with real creds —
+    // not shipped code; kept out of lint to avoid noise.
     "scripts/**"
   ],
   "rules": {
