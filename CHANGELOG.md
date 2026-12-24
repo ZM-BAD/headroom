@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Tooling — TypeScript 7.1 baseline (no TS 6 bridge); ESLint + typescript-eslint replaced by Oxlint; Prettier retained for formatting.
+
 ## [0.1.1] - 2026-11-09
 
 ### Fixed

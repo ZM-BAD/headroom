@@ -204,7 +204,7 @@ Don't run `npm run dev` in the background (stdin EOF kills it). Don't try to aut
 ### Verify
 
 - `typecheck` + `lint` pass, build succeeds, manifest has expected permissions.
-- Grep **string literals** in build artifacts (IDs, permission names) to confirm code landed — they survive minification; function names don't (esbuild mangles them).
+- Grep **string literals** in build artifacts (IDs, permission names) to confirm code landed — they survive minification; function names don't (the Oxc minifier mangles them).
 - After Upstash changes: `node scripts/probe-upstash.mjs` (live probe, self-cleans). Not part of `npm test`.
 
 ### WXT gotchas

@@ -103,13 +103,13 @@ full-history gitleaks scan and `npm audit`.
 For a faster targeted loop during development:
 
 ```bash
-npm run typecheck   # TypeScript type check (tsc --noEmit)
-npm run lint        # ESLint check
+npm run typecheck   # TypeScript 7.1 type check (tsc --noEmit)
+npm run lint        # Oxlint check
 npm run test:run    # Vitest unit tests (utils + adapters)
 npm run build       # Production build (wxt build does NOT typecheck!)
 ```
 
-> **`npm run build` uses esbuild for transpilation and does NOT type-check** — a green build ≠ type-correct. Run `typecheck` first.
+> **`npm run build` uses Vite/Rolldown (Oxc) for transpilation and does NOT type-check** — a green build ≠ type-correct. Run `typecheck` first.
 
 ### Testing
 
