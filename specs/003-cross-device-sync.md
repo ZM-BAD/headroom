@@ -80,7 +80,7 @@ sequenceDiagram
     B->>L: setLocalDialogue (merged record)
     B->>S: STATE_UPDATE (corrected display: real cumulative)
     B--)R: setDialogue (overwrite entire record, best-effort)
-    Note over B,R: Failure only warns, does not block UI;<br/>recomputed and recovered on next open
+    Note over B,R: Failure only warns, does not block UI#59;<br/>recomputed and recovered on next open
 ```
 
 **Relationship to 001 Diagram A**: 001 Diagram A is this flow's **single-device predecessor** (no Upstash involved, REPLACE locally). After 003 wiring, two items are preserved, one is modified, and one is added: ① `fetchHistory` primitive unchanged; ② "read cache first to display" already in 001 (`projectForTab` reads local cache and broadcasts on `PAGE_READY`), 003 reuses it; ③ REPLACE is upgraded to **union merge**; ④ new "background best-effort cloud push" post-sync added. **003's real additions are union + post-sync, not "display first"**.
