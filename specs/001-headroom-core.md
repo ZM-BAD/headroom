@@ -154,7 +154,7 @@ sequenceDiagram
     B->>B: Re-project active tab
     B->>S: STATE_UPDATE (reset to zero)
     B--)R: 003: delDialogue(Upstash DEL, best-effort)
-    Note over B,R: 003 wiring adds dashed step;<br/>mobile deletion goes through periodic alarm / home-page diff cleanup
+    Note over B,R: 003 wiring adds dashed step#59;<br/>mobile deletion goes through periodic alarm / home-page diff cleanup
 ```
 
 ### Architecture
