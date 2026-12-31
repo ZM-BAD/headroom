@@ -44,7 +44,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "@mermaid-lint/cli": "^0.88.0",
+    "@mermaid-lint/cli": "^0.89.0",
     "@vitest/coverage-v8": "^5.0.5",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
